@@ -1,2 +1,2 @@
 # KBarnes-Python-Work-Sample
-Spatial analysis of FEMA floodplain boundaries and flood risk in Connecticut using Python
+This project analyzes flooding incidents that occurred outside of Connecticut's FEMA-designated flood zones between 2020 and 2024 using Python, GeoPandas, and PySciPy. Methods include spatial overlay analysis, Moran's I spatial autocorrelation testing, and buffer-based proximity clustering. Data sources: FEMA National Flood Hazard Layer and NWS Storm Events Database. Produced for CRP 5680: Urban Data Science, Cornell University, Spring 2025.
